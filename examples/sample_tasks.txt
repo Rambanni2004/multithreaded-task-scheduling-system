@@ -1,0 +1,23 @@
+# Sample tasks for the task scheduler.
+#
+# Format (one task per line):
+#   name, duration_ms, priority [, fail]
+#
+#   name         up to 50 characters, must not contain a comma
+#   duration_ms  simulated run time, 1 - 60000
+#   priority     HIGH, MEDIUM or LOW
+#   fail         optional; the task ends in FAILED to demonstrate error handling
+#
+# Lines that start with '#' and empty lines are ignored.
+# Load this file with:  task_scheduler --load examples/sample_tasks.txt
+
+Generate monthly report, 4000, HIGH
+Compress old logs, 2500, LOW
+Sync customer data, 3000, MEDIUM
+Send email digest, 1500, MEDIUM
+Rebuild search index, 5000, HIGH
+Clean temporary files, 1200, LOW
+Validate backup, 3500, MEDIUM
+Import corrupted file, 1000, HIGH, fail
+Update dashboard, 2000, MEDIUM
+Archive invoices, 2800, LOW
