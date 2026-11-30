@@ -1,0 +1,39 @@
+# Build directories
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+/Testing/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# Runtime logs
+/logs/
+/test_logs/
+*.log
+
+# Local IDE settings
+.vscode/
+.idea/
+.vs/
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
